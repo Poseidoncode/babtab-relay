@@ -6,6 +6,15 @@ and [Semantic Versioning](https://semver.org/).
 
 ## [Unreleased]
 
+### Added
+
+- Web terminal tools for xterm.js pages (AWS Systems Manager Session Manager, Cloud Shell,
+  web SSH): `browser_terminal_read`, `browser_terminal_run`, `browser_terminal_key`.
+  Every command is shown verbatim on an approval card and must be allowed by the user
+  (even in YOLO mode); completion is detected with a per-run exit-code marker; long runs
+  return `status: "running"` + `runId` instead of being resent; terminal output is
+  redacted (AWS keys, private keys, passwords, tokens) and marked untrusted.
+
 ## [0.3.3] — 2026-11-07
 
 ### Added
