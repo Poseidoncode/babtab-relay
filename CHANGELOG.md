@@ -4,7 +4,15 @@ All notable changes to the public npm package `@babtab/relay`
 are documented here. Format follows [Keep a Changelog](https://keepachangelog.com/en/1.1.0/)
 and [Semantic Versioning](https://semver.org/).
 
-## [Unreleased]
+## [0.4.1] — 2026-12-31
+
+### Fixed
+
+- `setup` and the managed stdio bridge now pin `@babtab/relay@0.4.1`. 0.4.0 still reported
+  itself as 0.3.3, so `npx @babtab/relay@0.4.0 setup` wrote a config that launched 0.3.3
+  (no terminal tools). Upgrade with `npx -y @babtab/relay@0.4.1 setup ...`.
+
+## [0.4.0] — 2026-12-31
 
 ### Added
 
